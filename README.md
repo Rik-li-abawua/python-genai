@@ -132,7 +132,7 @@ client = genai.Client()
 ## Close a client
 
 Explicitly close the sync client to ensure that resources, such as the
-underlying HTTP connections, are properly cleaned up and closed.
+underlying HTTPs connections, are properly cleaned up and closed.
 
 ```python
 from google.genai import Client
